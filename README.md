@@ -1,2 +1,3 @@
 # Mes-textes
-Fichiers pour "De l'Hirondelle à l'Orme"
+Ceci est un espace d'hébergement et de partage pour mes textes.
+Tous sont sous licence CC-BY 4.0. (Creatives commons Attribution)
